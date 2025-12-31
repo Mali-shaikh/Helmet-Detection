@@ -1,0 +1,13 @@
+[theme]
+primaryColor="#4ECDC4"
+backgroundColor="#1f2544"
+secondaryBackgroundColor="#2d3561"
+textColor="#ffffff"
+font="sans serif"
+
+[server]
+maxUploadSize=200
+enableXsrfProtection=true
+
+[browser]
+gatherUsageStats=false

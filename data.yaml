@@ -1,0 +1,13 @@
+train: f:/Projects/Helmet-Detection/dataset/train/images
+val: f:/Projects/Helmet-Detection/dataset/valid/images
+test: f:/Projects/Helmet-Detection/dataset/test/images
+
+nc: 3
+names: ['head', 'helmet', 'person']
+
+roboflow:
+  workspace: gbc-tdplg
+  project: helmet-no-helmet
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/gbc-tdplg/helmet-no-helmet/dataset/1
